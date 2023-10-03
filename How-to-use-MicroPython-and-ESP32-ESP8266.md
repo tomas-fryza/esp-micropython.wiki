@@ -153,6 +153,14 @@ Test some other useful commands from [Quick reference for the ESP32](https://doc
 
 * [FireBeetle board](docs/firebeetle.md)
 
+## References
+
+1. Peter Kazarinoff. [How to install MicroPython on an ESP32 microcontroller ](https://pythonforundergradengineers.com/how-to-install-micropython-on-an-esp32.html)
+
+2. [Getting started with MicroPython on the ESP32](https://docs.micropython.org/en/latest/esp32/tutorial/intro.html)
+
+3. Rafael Aroca. [ESP32, Camera, MicroPython and NO esptool!](https://rafaelaroca.wordpress.com/2021/07/15/esp32-camera-micropython-and-no-esptool/)
+
 #### Tested on operating systems
 
 | **Version**                | **Result (yyyy-mm-dd)** | **Note**    |
