@@ -22,9 +22,9 @@ Thonny is a multiplatform IDE for MicroPython programming beginners. It has a si
     sudo apt install thonny
     ```
 
-2. Run the Thonny and select on-board interpreter. Go to **Run > Select interpreter...** and select `ESP32` or `ESP8266`. Test the [board](#Both) in **Shell**.
+2. Run the Thonny and select on-board interpreter. Go to **Run > Select interpreter...** and select `ESP32` or `ESP8266`. Test the [board](https://github.com/tomas-fryza/esp-micropython/wiki/How-to-use-MicroPython-and-ESP32-ESP8266#usage) in **Shell**.
 
-3. Copy/paste the [example blink](examples/01-blink/main.py) code and run the application by **Run > Run current script F5**.
+3. Copy/paste the [example blink](https://raw.githubusercontent.com/tomas-fryza/esp-micropython/main/examples/01-blink/main.py) code and run the application by **Run > Run current script F5**.
 
    ![thonny_blink](images/thonny_blink.png)
 
@@ -44,11 +44,11 @@ PyCharm is a powerful IDE that provides advanced features such as code completio
     * set `Device path` for your board, such as `/dev/ttyUSB0` in Linux
     * click on `OK` button
 
-    Test [REPL](#Both) in **Tools > MicroPython > MicroPython REPL Alt+Shift+R**. Press on-board reset button if necesary.
+    Test [REPL](https://github.com/tomas-fryza/esp-micropython/wiki/How-to-use-MicroPython-and-ESP32-ESP8266#usage) in **Tools > MicroPython > MicroPython REPL Alt+Shift+R**. Press on-board reset button if necesary.
 
     > **Note:** Sometimes, there is a useful function to clear all files store in device's memory. Select **Tools > MicroPython > Remove All Files from MicroPython Device**.
 
-5. Add a file to the project. Select **File > New... > Python file** and name it `main.py`. The missing packages will be installed to work with the ESP32/8266. Copy/paste the [example blink](examples/01-blink/main.py) code to `main.py` file.
+5. Add a file to the project. Select **File > New... > Python file** and name it `main.py`. The missing packages will be installed to work with the ESP32/8266. Copy/paste the [example blink](https://raw.githubusercontent.com/tomas-fryza/esp-micropython/main/examples/01-blink/main.py) code to `main.py` file.
 
 6. Upload a program. Right-click the `main.py` file in the project browser on the left side and select **Run 'Flash main.py'**.
 
@@ -72,7 +72,7 @@ PyCharm is a powerful IDE that provides advanced features such as code completio
     python3 -m jupyter_micropython_kernel.install
     ```
 
-3. Run Jupyter notebook and open [example](examples/99-jupyter/test_micropython.ipynb):
+3. Run Jupyter notebook and open [example](https://github.com/tomas-fryza/esp-micropython/blob/main/examples/99-jupyter/test_micropython.ipynb):
 
     ```shell
     jupyter-notebook
