@@ -1,4 +1,4 @@
-# IDEs for MicroPython
+# Usage
 
 There are several IDEs (Integrated Development Environments) available for MicroPython programming, each with its own unique features and benefits. The most popular IDEs for MicroPython programming are:
 
