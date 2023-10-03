@@ -79,3 +79,9 @@ PyCharm is a powerful IDE that provides advanced features such as code completio
     ```
 
    ![jupyter_basics](images/jupyter_basics.png)
+
+## References
+
+1. [Jupyter MicroPython Kernel](https://github.com/goatchurchprime/jupyter_micropython_kernel/tree/master)
+
+2. [MicroPython: Programming an ESP using Jupyter Notebook](https://lemariva.com/blog/2019/01/micropython-programming-an-esp-using-jupyter-notebook)
