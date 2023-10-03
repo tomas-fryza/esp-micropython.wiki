@@ -67,85 +67,85 @@ There are several very good tutorials how to install and use MicroPython on an E
 
 Test MicroPython via [PuTTY](https://putty.org/) or directly in terminal by `screen`. You need to press on-board reset button:
 
-    ```shell
-    screen /dev/ttyUSB0 115200
-    ```
+```shell
+screen /dev/ttyUSB0 115200
+```
 
-    > **Note:** To exit the `screen`, press `Ctrl+A`, followed by `K` and `Y`.
+> **Note:** To exit the `screen`, press `Ctrl+A`, followed by `K` and `Y`.
 
-    ```python
-    # Print string to a Shell
-    >>> print("Hi there!")
-    Hi there!
+```python
+# Print string to a Shell
+>>> print("Hi there!")
+Hi there!
 
-    # Operators used for the different functions like division,
-    # multiplication, addition, subtraction, ...
-    >>> 10/3
-    3.333333
-    >>> 10//3
-    3
-    >>> 10%3
-    1
-    >>> 10*3
-    30
-    >>> 10**3
-    1000
-    
-    # Integers, floats, strings
-    >>> type(10)
-    <class 'int'>
-    >>> type(10.0)
-    <class 'float'>
+# Operators used for the different functions like division,
+# multiplication, addition, subtraction, ...
+>>> 10/3
+3.333333
+>>> 10//3
+3
+>>> 10%3
+1
+>>> 10*3
+30
+>>> 10**3
+1000
 
-    >>> pi = 3.1415
-    >>> pi_str = str(pi)
-    >>> type(pi_str)
-    <class 'str'>
-    >>> len(pi_str)
-    6
+# Integers, floats, strings
+>>> type(10)
+<class 'int'>
+>>> type(10.0)
+<class 'float'>
 
-    # `ord` returns unicode code of a specified character
-    >>> ord("A")
-    65
-    >>> ord("a")
-    97
-    >>> ord("0")
-    48
+>>> pi = 3.1415
+>>> pi_str = str(pi)
+>>> type(pi_str)
+<class 'str'>
+>>> len(pi_str)
+6
 
-    >>> print(pi_str)
-    3.1415
-    >>> ord(pi_str[0])
-    51
-    >>> ord(pi_str[-1])
-    53
-    ```
+# `ord` returns unicode code of a specified character
+>>> ord("A")
+65
+>>> ord("a")
+97
+>>> ord("0")
+48
 
-    See MicroPython tutorials, such as [MicroPython Programming Basics with ESP32 and ESP8266](https://randomnerdtutorials.com/micropython-programming-basics-esp32-esp8266/) for detailed explanation.
+>>> print(pi_str)
+3.1415
+>>> ord(pi_str[0])
+51
+>>> ord(pi_str[-1])
+53
+```
 
-    Test some other useful commands from [Quick reference for the ESP32](https://docs.micropython.org/en/latest/esp32/quickref.html):
+See MicroPython tutorials, such as [MicroPython Programming Basics with ESP32 and ESP8266](https://randomnerdtutorials.com/micropython-programming-basics-esp32-esp8266/) for detailed explanation.
 
-    ```python
-    # A platform identifier
-    >>> import sys
-    >>> sys.platform
-    'esp32'
+Test some other useful commands from [Quick reference for the ESP32](https://docs.micropython.org/en/latest/esp32/quickref.html):
 
-    # Get the current frequency of the CPU and RTC time
-    >>> import machine
-    >>> help(machine)
-    >>> machine.freq()
-    >>> machine.RTC().datetime()
+```python
+# A platform identifier
+>>> import sys
+>>> sys.platform
+'esp32'
 
-    # Get Flash size in Bytes
-    >>> import esp
-    >>> esp.flash_size()
+# Get the current frequency of the CPU and RTC time
+>>> import machine
+>>> help(machine)
+>>> machine.freq()
+>>> machine.RTC().datetime()
 
-    # Read the internal temperature (in Fahrenheit)
-    >>> import esp32
-    >>> esp32.raw_temperature()
-    # FYI: temp_c = (temp_f-32) * (5/9)
-    #      temp_f = temp_c * (9/5) + 32
-    ```
+# Get Flash size in Bytes
+>>> import esp
+>>> esp.flash_size()
+
+# Read the internal temperature (in Fahrenheit)
+>>> import esp32
+>>> esp32.raw_temperature()
+# FYI: temp_c = (temp_f-32) * (5/9)
+#      temp_f = temp_c * (9/5) + 32
+```
 
 ## Useful information
 
