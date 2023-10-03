@@ -82,6 +82,8 @@ PyCharm is a powerful IDE that provides advanced features such as code completio
 
 ## References
 
-1. [Jupyter MicroPython Kernel](https://github.com/goatchurchprime/jupyter_micropython_kernel/tree/master)
+1. [Getting Started with the MicroPython in PyCharm for Raspberry Pi Pico](https://community.element14.com/products/raspberry-pi/raspberrypi_projects/b/blog/posts/getting-started-with-the-micropython-in-pycharm-for-raspberry-pi-pico)
 
-2. [MicroPython: Programming an ESP using Jupyter Notebook](https://lemariva.com/blog/2019/01/micropython-programming-an-esp-using-jupyter-notebook)
+2. [Jupyter MicroPython Kernel](https://github.com/goatchurchprime/jupyter_micropython_kernel/tree/master)
+
+3. [MicroPython: Programming an ESP using Jupyter Notebook](https://lemariva.com/blog/2019/01/micropython-programming-an-esp-using-jupyter-notebook)
