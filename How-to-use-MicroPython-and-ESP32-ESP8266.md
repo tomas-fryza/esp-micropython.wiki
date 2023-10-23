@@ -151,8 +151,6 @@ Test some other useful commands from [Quick reference for the ESP32](https://doc
 
 * [ESP32 brief overview](https://www.youtube.com/watch?v=DoctWoxIaH8) (YouTube video)
 
-* [FireBeetle board](docs/firebeetle.md)
-
 ## References
 
 1. Peter Kazarinoff. [How to install MicroPython on an ESP32 microcontroller ](https://pythonforundergradengineers.com/how-to-install-micropython-on-an-esp32.html)
