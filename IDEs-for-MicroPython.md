@@ -4,11 +4,11 @@ There are several IDEs (Integrated Development Environments) available for Micro
 
 * [Thonny](#thonny-ide)
 
+* [Mu](#mu)
+
 * [PyCharm](#pycharm)
 
 * [Jupyter](#micropython-in-jupyter)
-
-* [Mu](https://codewith.mu/) is another multiplatform IDE for MicroPython programming that is designed for beginners. It has a built-in MicroPython REPL and includes a tool for flashing firmware onto your board. It runs on Windows, macOS, and Linux.
 
 * [Visual Studio Code](https://code.visualstudio.com/) is a popular and versatile IDE that supports multiple programming languages, including MicroPython. It provides many useful features such as syntax highlighting, code completion, and debugging. It runs on Windows, macOS, and Linux.
 
@@ -27,6 +27,18 @@ Thonny is a multiplatform IDE for MicroPython programming beginners. It has a si
 3. Copy/paste the [example blink](https://raw.githubusercontent.com/tomas-fryza/esp-micropython/main/examples/01-blink/main.py) code and run the application by **Run > Run current script F5**.
 
    ![thonny_blink](images/thonny_blink.png)
+
+## Mu
+
+Mu is another multiplatform IDE for MicroPython programming that is designed for beginners. It has a built-in MicroPython REPL and includes a tool for flashing firmware onto your board. It runs on Windows, macOS, and Linux.
+
+1. Download and [install Mu](https://codewith.mu/en/download) for Windows, Mac OSX or Linux.
+
+2. Launch the application, select `ESP Micropython` mode, copy/paste the [example blink](https://raw.githubusercontent.com/tomas-fryza/esp-micropython/main/examples/01-blink/main.py) code, save the script on your local folder, connect the ESP32 board, and run the application.
+
+   ![mu_blink](images/mu_blink.png)
+
+Note that, when a program is running at an interactive console, pressing `Ctrl+C` will raise a KeyboardInterrupt exception on the main thread to stop the script. If it does not respond, press the onboard reset button.
 
 ## PyCharm
 
