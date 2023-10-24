@@ -31,7 +31,7 @@ There are several very good tutorials how to install and use MicroPython on an E
     espefuse.py --port /dev/ttyUSB0 summary
     ```
 
-## ESP32
+**For ESP32 chips:**
 
 3. [Download](http://micropython.org/download/) the latest firmware for your target device, such as `esp32-20230426-v1.20.0.bin` for Espressif ESP32.
 
@@ -47,7 +47,7 @@ There are several very good tutorials how to install and use MicroPython on an E
     esptool.py --chip esp32 --port /dev/ttyUSB0 write_flash -z 0x1000 esp32-20230426-v1.20.0.bin
     ```
 
-## ESP8266
+**For ESP8266 chips:**
 
 3. [Download](https://micropython.org/download/esp8266/) the latest firmware, such as `esp8266-20230426-v1.20.0.bin`.
 
@@ -153,7 +153,7 @@ Test some other useful commands from [Quick reference for the ESP32](https://doc
 
 ## References
 
-1. Peter Kazarinoff. [How to install MicroPython on an ESP32 microcontroller ](https://pythonforundergradengineers.com/how-to-install-micropython-on-an-esp32.html)
+1. Peter Kazarinoff. [How to install MicroPython on an ESP32 microcontroller](https://pythonforundergradengineers.com/how-to-install-micropython-on-an-esp32.html)
 
 2. [Getting started with MicroPython on the ESP32](https://docs.micropython.org/en/latest/esp32/tutorial/intro.html)
 

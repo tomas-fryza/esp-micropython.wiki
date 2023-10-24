@@ -16,7 +16,7 @@ There are several IDEs (Integrated Development Environments) available for Micro
 
 Thonny is a multiplatform IDE for MicroPython programming beginners. It has a simple and user-friendly interface and includes a MicroPython REPL (Read-Eval-Print Loop) that allows you to interact with the MicroPython interpreter and test your code in real-time.
 
-1. Download and install Thonny IDE from [webpage](https://thonny.org/) or directly in terminal:
+1. Download and install Thonny IDE from [webpage](https://thonny.org/) or directly in terminal (in Linux-based operating systems):
 
     ```shell
     sudo apt install thonny
@@ -28,6 +28,8 @@ Thonny is a multiplatform IDE for MicroPython programming beginners. It has a si
 
    ![thonny_blink](images/thonny_blink.png)
 
+   > **NOTE:** When a program is running at an interactive console, pressing `Ctrl+C` will raise a `KeyboardInterrupt`` exception on the main thread to stop the script. If it does not respond, press the onboard reset button.
+
 ## Mu
 
 Mu is another multiplatform IDE for MicroPython programming that is designed for beginners. It has a built-in MicroPython REPL and includes a tool for flashing firmware onto your board. It runs on Windows, macOS, and Linux.
@@ -37,8 +39,6 @@ Mu is another multiplatform IDE for MicroPython programming that is designed for
 2. Launch the application, select `ESP Micropython` mode, copy/paste the [example blink](https://raw.githubusercontent.com/tomas-fryza/esp-micropython/main/examples/01-blink/main.py) code, save the script on your local folder, connect the ESP32 board, and run the application.
 
    ![mu_blink](images/mu_blink.png)
-
-Note that, when a program is running at an interactive console, pressing `Ctrl+C` will raise a KeyboardInterrupt exception on the main thread to stop the script. If it does not respond, press the onboard reset button.
 
 ## PyCharm
 
